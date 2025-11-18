@@ -1,0 +1,78 @@
+Python - high level language
+         it is interpreted language which takes line by line 
+         and run along with compiling.
+         open source
+         
+miniconda - python package manager
+
+datatype -
+    String
+    Integer
+    Float
+    Boolean
+
+objects -
+    List
+    Dictionary
+    Set/Tuple
+
+condition branching (flow of control)-
+    if else
+    elif
+    nested if
+
+STDIN and STDOUT
+
+STDIN - standard input
+STDOUT - standard output
+
+In python inputs are always taken in String
+
+condition operators -
+    ==
+    !=
+    <
+    >
+    <=
+    >=
+
+\n - new line
+\t - tab
+
+Loops -
+    for
+    while
+
+Modules -
+    os 
+    sys
+    re
+    math
+    random
+    datetime
+    json
+
+File modes -
+    r - read
+    w - write
+    a - append
+    r+ - read and write
+    w+ - write and read
+    a+ - append and read
+    rb - read binary
+    wb - write binary
+    ab - append binary
+
+compiler
+interpreter
+
+functions - u can use the functions as variable in python
+
+PYPI Modules -
+pypi.org - u can install any modules from this site and use in ur program.
+step -
+    1. go to pypi.org
+    2. search or select any module for eg. faker
+    3. install in ur program via pip or as per suggested in module
+    4. now there will be defination how the module works, use it that way.
+        like faker generates fake data. 
